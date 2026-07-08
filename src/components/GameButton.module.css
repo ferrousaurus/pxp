@@ -1,0 +1,11 @@
+.root {
+    border-width: 0.25rem;
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}
+
+.root:hover {
+    background-color: var(--mantine-color-gray-2);
+}

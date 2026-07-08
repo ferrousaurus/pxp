@@ -1,0 +1,35 @@
+{
+  "lsp": {
+    "deno": {
+      "settings": {
+        "deno": {
+          "enable": true,
+        },
+      },
+    },
+  },
+  "language_servers": [
+    "...",
+    "!typescript-language-server",
+    "!vtsls",
+    "!eslint",
+    "!oxlint",
+    "!oxfmt",
+    "!tsgo",
+    "!tailwindcss-language-server",
+  ],
+  "languages": {
+    "JavaScript": {
+      "language_servers": ["deno"],
+      "formatter": "language_server",
+    },
+    "TypeScript": {
+      "language_servers": ["deno"],
+      "formatter": "language_server",
+    },
+    "TSX": {
+      "language_servers": ["deno"],
+      "formatter": "language_server",
+    },
+  },
+}
